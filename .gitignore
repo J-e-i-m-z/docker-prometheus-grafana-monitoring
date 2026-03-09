@@ -1,0 +1,25 @@
+# Docker volumes
+prometheus_data/
+grafana_data/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment files
+.env
+*.env
+
+# Backup files
+*.bak
+*.backup
